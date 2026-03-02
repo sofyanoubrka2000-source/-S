@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sofyane | Barca x Luffy</title>
+    <style>
+        :root { --gold: #edbb00; --fcb-blue: #004d98; --fcb-red: #a50044; }
+        body { margin: 0; background: #050505; color: white; font-family: 'Segoe UI', sans-serif; overflow-x: hidden; }
+
+        /* شاشة الإنترو */
+        #intro {
+            position: fixed; width: 100%; height: 100%; background: #000;
+            display: flex; flex-direction: column; justify-content: center; align-items: center; z-index: 1000; transition: 1s ease;
+        }
+        .profile-img { width: 120px; height: 120px; border-radius: 50%; border: 2px solid var(--gold); margin-bottom: 20px; }
+        .enter-btn { background: linear-gradient(45deg, var(--fcb-blue), var(--fcb-red)); color: white; border: 1px solid var(--gold); padding: 15px 45px; border-radius: 50px; cursor: pointer; font-weight: bold; font-size: 18px; box-shadow: 0 0 15px var(--fcb-red); transition: 0.3s; }
+
+        /* لوفي البرشلوني المتحرك */
+        .luffy-mascot {
+            position: fixed; bottom: 20px; right: 20px; width: 120px; z-index: 999;
+            filter: drop-shadow(0 0 10px var(--gold));
+            animation: luffyJump 2s infinite ease-in-out;
+            pointer-events: none;
+        }
+        @keyframes luffyJump { 0%, 100% { transform: translateY(0) rotate(0); } 50% { transform: translateY(-20px) rotate(5deg); } }
+
+        /* محتوى المعرض */
+        .container { display: none; padding: 20px; max-width: 850px; margin: 0 auto; opacity: 0; transition: 2s; }
+        .section-title { text-align: center; color: var(--gold); font-size: 2.5rem; margin: 40px 0; text-shadow: 0 0 15px rgba(237, 187, 0, 0.4); }
+
+        /* كرت الصورة الزجاجي */
+        .history-item { margin-bottom: 70px; border-radius: 20px; overflow: hidden; background: rgba(255, 255, 255, 0.02); border: 1px solid rgba(255, 255, 255, 0.1); box-shadow: 0 10px 30px rgba(0,0,0,0.5); }
+        .history-item img { width: 100%; display: block; }
+        
+        .description-box { padding: 30px; background: rgba(0, 0, 0, 0.75); backdrop-filter: blur(12px); border-top: 3px solid var(--fcb-red); }
+        .description-box h3 { color: var(--gold); font-size: 1.7rem; margin: 0 0 15px 0; }
+        .description-box p { color: #eee; line-height: 1.8; font-size: 1.1rem; margin: 0; }
+
+        /* الفوتر (الكؤوس) */
+        footer { text-align: center; padding: 60px 0; border-top: 1px solid #222; margin-top: 50px; }
+        .trophy-icon { font-size: 40px; color: var(--gold); text-shadow: 0 0 10px var(--gold); }
+    </style>
+</head>
+<body>
+
+    <div id="intro">
+        <img src="sofyan.jpg" class="profile-img">
+        <h2 style="color: #ccc; margin-bottom: 25px;">متحف سفيان: لوفي في قلب الكامب نو</h2>
+        <button class="enter-btn" onclick="start()">دخول العالم الرقمي</button>
+    </div>
+
+    <img src="1000083151.jpg" id="luffy" class="luffy-mascot" style="display:none;">
+
+    <div class="container" id="main">
+        <h1 class="section-title">تاريخ العظمة بلوغرانا</h1>
+
+        <div class="history-item">
+            <img src="1000083143.jpg">
+            <div class="description-box">
+                <h3>البداية التي هزت العالم</h3>
+                <p>من لمساته الأولى، كان من الواضح أننا نشاهد سحراً لا يتكرر. هنا كان ليو يرسم أولى ملامح الأسطورة.</p>
+            </div>
+        </div>
+
+        <div class="history-item">
+            <img src="1000083140.jpg">
+            <div class="description-box">
+                <h3>الأب الروحي: يوهان كرويف</h3>
+                <p>ابتسامة الثورة. كرويف لم يكن مجرد لاعب، بل الفيلسوف الذي منح برشلونة هويتها الأبدية.</p>
+            </div>
+        </div>
+
+        <div class="history-item">
+            <img src="1000083138.jpg">
+            <div class="description-box">
+                <h3>ملك منصات التتويج</h3>
+                <p>ثلاثية تاريخية بصم عليها البرغوث. هيبة الكأس القارية تعانق عظمة اللاعب الأفضل في التاريخ.</p>
+            </div>
+        </div>
+
+        <div class="history-item">
+            <img src="1000083139.jpg">
+            <div class="description-box">
+                <h3>الثلاثي المرعب: MSN</h3>
+                <p>ميسي، سواريز، ونيمار.. أعظم خط هجوم عرفه التاريخ، تفاهم فطري جعل العالم يرتجف خوفاً.</p>
+            </div>
+        </div>
+
+        <div class="history-item">
+            <img src="1000083142.jpg">
+            <div class="description-box">
+                <h3>ليلة زلزال البيرنابيو</h3>
+                <p>6-2.. النتيجة التي ستبقى محفورة في ذاكرة كل برشلوني، إعلان السيادة المطلقة في قلب مدريد.</p>
+            </div>
+        </div>
+
+        <div class="history-item">
+            <img src="1000083141.jpg">
+            <div class="description-box">
+                <h3>روح العائلة البلوغرانا</h3>
+                <p>هكذا يحتفل الأبطال، وهكذا تصنع الروح القتالية المجد المستمر لكيان برشلونة العظيم.</p>
+            </div>
+        </div>
+
+        <footer>
+            <div class="trophy-icon">🏆🏆🏆🏆🏆</div>
+            <p style="color: var(--gold); font-weight: bold; margin-top: 10px;">MES QUE UN CLUB</p>
+            <p style="color: #444; font-size: 0.9rem;">تم التطوير بواسطة سفيان &copy; 2026</p>
+        </footer>
+    </div>
+
+    <script>
+        function start() {
+            document.getElementById('intro').style.transform = 'scale(0)';
+            document.getElementById('intro').style.opacity = '0';
+            setTimeout(() => {
+                document.getElementById('intro').style.display = 'none';
+                document.getElementById('luffy').style.display = 'block';
+                let m = document.getElementById('main');
+                m.style.display = 'block';
+                setTimeout(() => { m.style.opacity = '1'; }, 100);
+            }, 800);
+        }
+    </script>
+</body>
+</html>
